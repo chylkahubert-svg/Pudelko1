@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Pudelko/Pudelko.csproj" />
+  <Project Path="PudelkoLibrary/PudelkoLibrary.csproj" />
+  <Project Path="PudelkoTest/PudelkoTest.csproj" />
+</Solution>
